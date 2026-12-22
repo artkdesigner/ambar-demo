@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://artkdesigner.github.io/ambar-demo/sitemap.xml

@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#208;&#154;&#208;&#189;&#208;&#190;&#208;&#191;&#208;&#186;&#208;&#176; / &#208;&#151;&#208;&#176;&#208;&#186;&#209;&#128;&#209;&#139;&#209;&#130;&#209;&#140;">
+<mask id="stroke0_0_6" fill="white">
+<path d="M8 0H40V32L32 40H0V8L8 0Z"/>
+</mask>
+<path id="&#208;&#160;&#208;&#176;&#208;&#188;&#208;&#186;&#208;&#176;" d="M40 0H8L0 8V40H32L40 32V0Z" stroke-width="4" stroke="#F9F5F2" stroke-opacity="0.68" mask="url(#stroke0_0_6)"/>
+<g id="icons / close">
+<path id="Vector" d="M24.4424 16.4424L20.8848 20L24.4424 23.5576L23.5576 24.4424L20 20.8848L16.4424 24.4424L15.5576 23.5576L19.1152 20L15.5576 16.4424L16.4424 15.5576L20 19.1152L23.5576 15.5576L24.4424 16.4424Z" fill="#F9F5F2" fill-opacity="0.68"/>
+</g>
+</g>
+</svg>
