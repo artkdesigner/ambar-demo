@@ -1,8 +1,0 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="menu-toggle">
-<path id="background" d="M52 44.2L44.2 52H0V7.8L7.8 0H52V44.2Z" fill="#F9F5F2"/>
-<g id="close-icon">
-<path id="icon-path" d="M33.1078 20.3078L27.4156 26L33.1078 31.6922L31.6922 33.1078L26 27.4156L20.3078 33.1078L18.8922 31.6922L24.5844 26L18.8922 20.3078L20.3078 18.8922L26 24.5844L31.6922 18.8922L33.1078 20.3078Z" fill="#4D463D"/>
-</g>
-</g>
-</svg>
