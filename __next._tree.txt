@@ -1,7 +1,6 @@
-:HL["/ambar-demo/_next/static/chunks/3om-8q89alb1b.css","style"]
-:HC["/",""]
-:HL["/ambar-demo/_next/static/chunks/3d5cla4dw-w8n.css","style"]
-:HL["/ambar-demo/_next/static/chunks/0zs7kpv62fnrf.css","style"]
+:HL["/ambar-demo/_next/static/css/1232539de181966e.css","style"]
+:HL["/ambar-demo/_next/static/css/348214232a4534e8.css","style"]
+:HL["/ambar-demo/_next/static/css/8628554fa854f0d7.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(frontend)","h":112,"c":"$Q2"}]]
-0:{"b":"5YoGGi2dCZyJsI83p5_GU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BoZuC_Km32YPs2isEk-2_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
